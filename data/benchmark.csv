@@ -1,0 +1,29 @@
+host,track,category,is_shopify,readiness_score,csr_risk,raw_word_count,oai_searchbot,chatgpt_user,perplexitybot,claude_searchbot,waf_challenge_triggered,failed_checks,audited_at
+allbirds.com,shopify,"Footwear",True,45,none,15076,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:09:37.164Z
+bellroy.com,shopify,"Wallets / Carry",False,45,none,923,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:14:14.256Z
+chubbiesshorts.com,shopify,"Apparel",False,45,none,1203,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:14:20.048Z
+deathwishcoffee.com,shopify,"Coffee DTC",True,45,none,1770,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:09:38.437Z
+fellowproducts.com,shopify,"Coffee Gear",True,50,none,392,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema",2026-12-27T10:09:40.016Z
+grovemade.com,shopify,"Desk Accessories",False,0,severe,0,403,403,403,403,True,"ecom.bot_access;ecom.ssr_visibility;ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.catalog_feed;ecom.buying_guide_specs",2026-12-27T10:14:15.622Z
+gymshark.com,shopify,"Activewear",False,80,none,12585,200,200,200,200,False,"ecom.shipping_returns_schema;ecom.buying_guide_specs",2026-12-27T10:14:09.492Z
+hydroflask.com,shopify,"Drinkware",False,0,severe,0,403,403,403,403,True,"ecom.bot_access;ecom.ssr_visibility;ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.catalog_feed;ecom.buying_guide_specs",2026-12-27T10:14:23.669Z
+orbitkey.com,shopify,"EDC / Organizers",True,45,none,1869,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:09:37.777Z
+peakdesign.com,shopify,"Camera / Bags",False,65,none,213,200,200,200,200,False,"ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:14:15.823Z
+ridge.com,shopify,"EDC / Wallets",False,0,severe,0,403,403,403,403,True,"ecom.bot_access;ecom.ssr_visibility;ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.catalog_feed;ecom.buying_guide_specs",2026-12-27T10:14:04.179Z
+ugmonk.com,shopify,"Desk Accessories",True,45,none,3252,200,200,200,200,False,"ecom.product_offer_schema;ecom.shipping_returns_schema;ecom.reviews_schema;ecom.buying_guide_specs",2026-12-27T10:09:37.265Z
+posthog.com,saas,"Product Analytics",False,40,severe,40,200,200,200,200,False,"saas.ssr_visibility;saas.pricing_crawlable;saas.comparison_pages;saas.faq_docs",2026-12-27T10:14:25.871Z
+cal.com,saas,"Scheduling",False,100,none,3650,200,200,200,200,False,"",2026-12-27T10:14:26.108Z
+dub.co,saas,"Link Attribution",False,100,none,2111,200,200,200,200,False,"",2026-12-27T10:14:27.474Z
+tally.so,saas,"Forms",False,100,none,1870,200,200,200,200,False,"",2026-12-27T10:14:28.748Z
+buttondown.com,saas,"Newsletters",False,100,none,820,200,200,200,200,False,"",2026-12-27T10:14:27.989Z
+linear.app,saas,"Issue Tracking",False,65,none,749,200,200,200,200,False,"saas.comparison_pages;saas.software_schema;saas.entity_authority",2026-12-27T10:14:28.715Z
+resend.com,saas,"Email API",False,85,none,2622,200,200,200,200,False,"saas.comparison_pages",2026-12-27T10:14:30.701Z
+supabase.com,saas,"Backend / Postgres",False,85,none,1432,200,200,200,200,False,"saas.comparison_pages",2026-12-27T10:14:30.080Z
+plausible.io,saas,"Web Analytics",False,85,none,1354,200,200,200,200,False,"saas.software_schema",2026-12-27T10:14:30.490Z
+loops.so,saas,"SaaS Email",False,100,none,1483,200,200,200,200,False,"",2026-12-27T10:14:31.309Z
+raycast.com,saas,"Productivity",False,85,none,1516,200,200,200,200,False,"saas.software_schema",2026-12-27T10:14:33.499Z
+railway.com,saas,"Cloud Hosting",False,100,none,1352,200,200,200,200,False,"",2026-12-27T10:14:33.344Z
+render.com,saas,"Cloud Hosting",False,100,none,1458,200,200,200,200,False,"",2026-12-27T10:14:33.036Z
+clerk.com,saas,"Auth",False,70,none,3449,200,200,200,200,False,"saas.comparison_pages;saas.software_schema",2026-12-27T10:14:33.586Z
+mintlify.com,saas,"Docs",False,100,none,670,200,200,200,200,False,"",2026-12-27T10:14:37.037Z
+framer.com,saas,"Web Builder",False,65,none,1060,200,200,200,200,False,"saas.comparison_pages;saas.software_schema;saas.faq_docs",2026-12-27T10:14:37.575Z
