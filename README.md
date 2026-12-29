@@ -3,8 +3,8 @@
 > Reproducible empirical benchmark auditing **12 well-known Shopify / DTC brands** and **16 top SaaS / DevTools sites** on AI crawler accessibility (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`), raw no-JS HTML visibility, and AI shopping / software structured data.
 
 - **Test your own store or SaaS live (free, no signup):** [maoxunxing.com/ai/geo-health-check](https://maoxunxing.com/ai/geo-health-check/)
-- **Run from Claude Code / Cursor (Official MCP Registry):** `io.github.XingMXTeam/geo-citation-xray-mcp` · Remote MCP: `https://maoxunxing.com/ai/api/mcp/`
-- **Open Dataset Files:** [`data/benchmark.json`](data/benchmark.json) · [`data/benchmark.csv`](data/benchmark.csv)
+- **Run from Claude Code / Cursor (Official MCP Registry):** `io.github.XingMXTeam/geo-citation-xray-mcp` · Remote MCP: `https://maoxunxing.com/ai/api/mcp/` · [Glama Grade A (100% Uptime)](https://glama.ai/mcp/connectors/io.github.XingMXTeam/geo-citation-xray-mcp)
+- **Open Dataset Files:** [`data/benchmark.json`](data/benchmark.json) · [`data/benchmark.csv`](data/benchmark.csv) · [Methodology write-up on dev.to](https://dev.to/xingmxteam/i-audited-28-shopify-saas-sites-for-chatgptperplexity-readiness-100-of-reachable-stores-missed-526d)
 
 ---
 
